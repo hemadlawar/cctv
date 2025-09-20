@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RemasCCTV" group-title="",RemasCCTV
+rtsp://admin:Ping12345@86.105.145.43:8080/cam/realmonitor?channel=1&amp;subtype=1
